@@ -1,4 +1,5 @@
-![Monica Giraldo](./banner.png)
+![Monica Giraldo]<img width="2172" height="724" alt="Blue-Hour Mountain Network Masthead" src="https://github.com/user-attachments/assets/3ea81dd1-79bd-489a-8057-fad3fc1e2719" />
+
 
 **Cyber Security | Network Security | Cloud Security**
 
