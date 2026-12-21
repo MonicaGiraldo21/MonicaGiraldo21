@@ -1,53 +1,55 @@
+# Monica Giraldo
 
-<h1 align="center">Hi 👋, I'm Monica Giraldo</h1>
+**Cyber Security | Network Security | Cloud Security**
 
-<h3 align="center">Aspiring Cybersecurity Professional | IT Enthusiast</h3>
+Perth, Western Australia
 
----
+## Professional Profile
 
-### 👩‍💻 About Me
+Cyber Security student currently completing a Certificate IV
+in Cyber Security at North Metropolitan TAFE.
 
-- 🔐 Passionate about Cybersecurity and Information Technology
-- 🌱 Currently learning Cybersecurity, Networking and Cloud Security
-- ☁️ Exploring Microsoft Azure and Microsoft Entra ID
-- 🐧 Interested in Linux and Windows administration
-- 🎯 Working towards developing practical cybersecurity skills
+Transitioning into cybersecurity with hands-on experience
+in network configuration, Windows Server administration,
+identity and access management, and Microsoft Azure through
+academic projects and independent home labs.
 
-### 🛠️ Technologies & Tools
+Interested in security operations, cloud security and
+information security governance.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cybersecurity-000000?style=for-the-badge&logo=hackthebox&logoColor=green" />
-</p>
+## Technical Skills
 
+| Area | Technologies & Skills |
+|---|---|
+| Networking | TCP/IP, VLANs, DNS, DHCP, ACLs, Cisco IOS |
+| Systems | Windows Server, Active Directory, Linux |
+| Cloud | Microsoft Azure, Entra ID, NSGs |
+| Security | RBAC, NTFS Permissions, Wireshark |
+| Virtualisation | Hyper-V, VMware Workstation |
+| Scripting | Python |
 
+## Featured Projects
 
-### 📚 Currently Learning
+### [SecureEdge — Cybersecurity Home Lab](https://github.com/MonicaGiraldo21/SecureEdge-Cybersecurity-Home-Lab)
 
-- Network Security
-- Identity and Access Management
-- Cloud Security
-- Security Fundamentals
+Simulated enterprise infrastructure built with Hyper-V
+to develop and validate security controls.
 
-### 🎯 My Goals
+- Active Directory and DNS deployment
+- Network isolation and configuration
+- Identity and access management
+- File server security and permissions
+- Technical troubleshooting and documentation
 
-- Build practical cybersecurity projects
-- Develop hands-on technical skills
-- Document my learning journey
-- Grow as a cybersecurity professional
+## Currently Developing
 
----
+- Security monitoring and SIEM
+- Windows security event analysis
+- Cloud security
+- Incident investigation
 
-### 📫 Connect With Me
+## Education & Certifications
 
-- GitHub: [@monicagiraldo21](https://github.com/monicagiraldo21)
-
----
-
-<p align="center">
-  <i>Learning every day. Building skills. Securing the digital world. 🔐</i>
-</p>
+- Certificate IV in Cyber Security — In Progress
+- Google Cybersecurity Professional Certificate - In progress
+- 
