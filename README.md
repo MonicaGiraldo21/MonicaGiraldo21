@@ -5,21 +5,7 @@
 Perth, Western Australia
 
 ## Professional Profile
-Cyber Security student at North Metropolitan TAFE, transitioning into the technology industry with practical experience in Active Directory, network configuration, Windows Server and Microsoft Azure.
-
-My interests include security operations, cloud security and information security governance. Through independent home labs, I build, secure and troubleshoot simulated enterprise environments.
-
-
-## Technical Skills
-
-| Area | Technologies & Skills |
-|---|---|
-| Networking | TCP/IP, VLANs, DNS, DHCP, ACLs, Cisco IOS |
-| Systems | Windows Server, Active Directory, Linux |
-| Cloud | Microsoft Azure, Entra ID, NSGs |
-| Security | RBAC, NTFS Permissions, Wireshark |
-| Virtualisation | Hyper-V, VMware Workstation |
-| Scripting | Python |
+Cyber Security student at North Metropolitan TAFE, transitioning into the technology industry with practical experience in Active Directory, network configuration, Windows Server and Microsoft Azure.My interests include security operations, cloud security and information security governance. Through independent home labs, I build, secure and troubleshoot simulated enterprise environments.
 
 ## Featured Projects
 
@@ -33,6 +19,19 @@ to develop and validate security controls.
 - Identity and access management
 - File server security and permissions
 - Technical troubleshooting and documentation
+
+## Technical Skills
+
+| Area | Technologies & Skills |
+|---|---|
+| Networking | TCP/IP, VLANs, DNS, DHCP, ACLs, Cisco IOS |
+| Systems | Windows Server, Active Directory, Linux |
+| Cloud | Microsoft Azure, Entra ID, NSGs |
+| Security | RBAC, NTFS Permissions, Wireshark |
+| Virtualisation | Hyper-V, VMware Workstation |
+| Scripting | Python |
+
+
 
 ## Currently Developing
 
