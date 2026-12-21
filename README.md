@@ -5,17 +5,10 @@
 Perth, Western Australia
 
 ## Professional Profile
+Cyber Security student at North Metropolitan TAFE, transitioning into the technology industry with practical experience in Active Directory, network configuration, Windows Server and Microsoft Azure.
 
-Cyber Security student currently completing a Certificate IV
-in Cyber Security at North Metropolitan TAFE.
+My interests include security operations, cloud security and information security governance. Through independent home labs, I build, secure and troubleshoot simulated enterprise environments.
 
-Transitioning into cybersecurity with hands-on experience
-in network configuration, Windows Server administration,
-identity and access management, and Microsoft Azure through
-academic projects and independent home labs.
-
-Interested in security operations, cloud security and
-information security governance.
 
 ## Technical Skills
 
