@@ -3,7 +3,6 @@
 
 **Cyber Security | Network Security | Cloud Security**
 
-Perth, Western Australia
 
 ## Professional Profile
 ## Professional Profile
