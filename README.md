@@ -1,4 +1,5 @@
 ![Monica Giraldo](./banner.png)
+
 **Cyber Security | Network Security | Cloud Security**
 
 Perth, Western Australia
