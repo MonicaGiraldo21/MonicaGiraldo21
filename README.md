@@ -6,8 +6,16 @@
 Perth, Western Australia
 
 ## Professional Profile
-Cyber Security student at North Metropolitan TAFE, transitioning into the technology industry with practical experience in Active Directory, network configuration, Windows Server and Microsoft Azure.My interests include security operations, cloud security and information security governance. Through independent home labs, I build, secure and troubleshoot simulated enterprise environments.
+## Professional Profile
 
+Cyber Security student at North Metropolitan TAFE with practical
+experience in Active Directory, network configuration, Windows
+Server and Microsoft Azure.
+
+Through independent home labs, I build, secure and troubleshoot
+simulated enterprise environments. My professional interests
+include security operations, cloud security and information
+security governance.
 ## Featured Projects
 
 ### [SecureEdge — Cybersecurity Home Lab](https://github.com/MonicaGiraldo21/SecureEdge-Cybersecurity-Home-Lab)
