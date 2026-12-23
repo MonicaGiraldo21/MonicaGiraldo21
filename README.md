@@ -3,8 +3,6 @@
 
 **Cyber Security | Network Security | Cloud Security**
 
-
-## Professional Profile
 ## Professional Profile
 
 Cyber Security student at North Metropolitan TAFE with practical
